@@ -93,65 +93,60 @@ Passionate about building intelligent systems 🤖 and solving real-world proble
 
 ## 🧠 Technologies & Tools
 
-
 <h2>🧠 Technologies & Tools</h2>
 
 <table>
 <tr>
 <td><b>Languages</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css" height="40" alt="Python, Java, JavaScript, HTML, CSS"> · SQL
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql" height="40" alt="Languages">
 </td>
 </tr>
 
 <tr>
 <td><b>Backend</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs" height="40" alt="FastAPI, Flask, Node.js">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/sqlalchemy/sqlalchemy-original.svg" height="40" alt="SQLAlchemy" title="SQLAlchemy">
-· REST APIs
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs" height="40" alt="Backend">
 </td>
 </tr>
 
 <tr>
 <td><b>Frontend</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap" height="40" alt="React, Tailwind CSS, Bootstrap">
+<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap" height="40" alt="Frontend">
 </td>
 </tr>
 
 <tr>
 <td><b>Database</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" height="40" alt="MySQL, MongoDB">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="40" alt="Microsoft SQL Server" title="Microsoft SQL Server">
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" height="40" alt="Databases">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="40" alt="SQL Server">
 </td>
 </tr>
 
 <tr>
 <td><b>Cloud & Tools</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=firebase,aws,git,github,docker,vscode,linux" height="40" alt="Firebase, AWS, Git, GitHub, Docker, VS Code, Linux">
-· Uvicorn · Alembic
+<img src="https://skillicons.dev/icons?i=firebase,aws,git,github,docker,vscode,linux" height="40" alt="Cloud and Tools">
 </td>
 </tr>
 
 <tr>
 <td><b>AI & ML</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,keras,opencv" height="40" alt="TensorFlow, PyTorch, Scikit-learn, Keras, OpenCV">
-· Machine Learning · Deep Learning · NLP · RNN · LSTM · Transformers · BERT · GPT · LLMs
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,keras,opencv" height="40" alt="AI and Machine Learning">
 </td>
 </tr>
 
 <tr>
 <td><b>Generative AI</b></td>
 <td>
-<img src="https://cdn.simpleicons.org/huggingface" height="40" alt="Hugging Face" title="Hugging Face">
-· Prompt Engineering · Text Generation · Embeddings · RAG
+<img src="https://skillicons.dev/icons?i=huggingface" height="40" alt="Hugging Face">
 </td>
 </tr>
 </table>
+
 
 ### 📊 GitHub Profile Summary
 
