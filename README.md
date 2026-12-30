@@ -93,67 +93,31 @@ Passionate about building intelligent systems 🤖 and solving real-world proble
 
 ## 🧠 Technologies & Tools
 
-### 🔹 Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css" alt="Python, Java, JavaScript, HTML, CSS">
-  <br>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge">
-</p>
-
-### 🔹 Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs" alt="FastAPI, Flask, Node.js">
-  <br>
-  <img src="https://img.shields.io/badge/REST%20APIs-0A66C2?style=for-the-badge">
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge">
-</p>
-
-### 🔹 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap" alt="React, Tailwind CSS, Bootstrap">
-</p>
-
-### 🔹 Database
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="MySQL, MongoDB">
-  <br>
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge">
-</p>
-
-### 🤖 AI & Machine Learning
-<p>
-  <img src="https://img.shields.io/badge/Machine%20Learning-0E75B6?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Deep%20Learning-6F42C1?style=for-the-badge">
-  <img src="https://img.shields.io/badge/NLP-2EA44F?style=for-the-badge">
-  <img src="https://img.shields.io/badge/RNN-E36209?style=for-the-badge">
-  <img src="https://img.shields.io/badge/LSTM-D73A49?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Transformers-5A32A3?style=for-the-badge">
-  <img src="https://img.shields.io/badge/BERT-005CC5?style=for-the-badge">
-  <img src="https://img.shields.io/badge/GPT-10A37F?style=for-the-badge">
-  <img src="https://img.shields.io/badge/LLMs-24292E?style=for-the-badge">
-</p>
-
-### ✨ Generative AI
-<p>
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-8250DF?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Text%20Generation-BF3989?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Embeddings-1B7C83?style=for-the-badge">
-  <img src="https://img.shields.io/badge/RAG-9A6700?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black">
-</p>
-
-### 🔹 Cloud
-<p>
-  <img src="https://skillicons.dev/icons?i=firebase,aws" alt="Firebase, AWS">
-</p>
-
-### 🛠️ Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux" alt="Git, GitHub, Docker, VS Code, Linux">
-  <br>
-  <img src="https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Alembic-555555?style=for-the-badge">
-</p>
+<table>
+<tr><td><b>Languages</b></td><td>
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css" height="40" alt="Python, Java, JavaScript, HTML, CSS"> · SQL
+</td></tr>
+<tr><td><b>Backend</b></td><td>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs" height="40" alt="FastAPI, Flask, Node.js">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/sqlalchemy/sqlalchemy-original.svg" height="40" alt="SQLAlchemy" title="SQLAlchemy"> · REST APIs
+</td></tr>
+<tr><td><b>Frontend</b></td><td>
+<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap" height="40" alt="React, Tailwind CSS, Bootstrap">
+</td></tr>
+<tr><td><b>Database</b></td><td>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" height="40" alt="MySQL, MongoDB">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="40" alt="Microsoft SQL Server" title="Microsoft SQL Server">
+</td></tr>
+<tr><td><b>Cloud & Tools</b></td><td>
+<img src="https://skillicons.dev/icons?i=firebase,aws,git,github,docker,vscode,linux" height="40" alt="Firebase, AWS, Git, GitHub, Docker, VS Code, Linux"> · Uvicorn · Alembic
+</td></tr>
+<tr><td><b>AI & ML</b></td><td>
+Machine Learning · Deep Learning · NLP · RNN · LSTM · Transformers · BERT · GPT · LLMs
+</td></tr>
+<tr><td><b>Generative AI</b></td><td>
+<img src="https://cdn.simpleicons.org/huggingface" height="28" alt="Hugging Face" title="Hugging Face"> Hugging Face · Prompt Engineering · Text Generation · Embeddings · RAG
+</td></tr>
+</table>
 
 ---
 
