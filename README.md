@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="ChatGPT Image Mar 17, 2026, 11_56_37p.png" width="100%">
+<img src="Cinematic Data Science Battlefield Portfolio.png" width="100%">
 
 <br>
 
