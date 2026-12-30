@@ -93,8 +93,6 @@ Passionate about building intelligent systems 🤖 and solving real-world proble
 
 ## 🧠 Technologies & Tools
 
-<h2>🧠 Technologies & Tools</h2>
-
 <table width="100%">
 <tr>
 <td><b>Languages</b></td>
