@@ -93,6 +93,7 @@ Passionate about building intelligent systems 🤖 and solving real-world proble
 
 ## 🧠 Technologies & Tools
 
+
 <h2>🧠 Technologies & Tools</h2>
 
 <table>
@@ -120,7 +121,7 @@ Passionate about building intelligent systems 🤖 and solving real-world proble
 <tr>
 <td><b>Database</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" height="40" alt="Databases">
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" height="40" alt="MySQL and MongoDB">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="40" alt="SQL Server">
 </td>
 </tr>
@@ -135,17 +136,11 @@ Passionate about building intelligent systems 🤖 and solving real-world proble
 <tr>
 <td><b>AI & ML</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,keras,opencv" height="40" alt="AI and Machine Learning">
-</td>
-</tr>
-
-<tr>
-<td><b>Generative AI</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=huggingface" height="40" alt="Hugging Face">
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv" height="40" alt="AI and ML">
 </td>
 </tr>
 </table>
+
 
 
 ### 📊 GitHub Profile Summary
