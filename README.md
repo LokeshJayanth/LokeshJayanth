@@ -81,44 +81,19 @@ Passionate about building intelligent systems 🤖 and solving real-world proble
 
 ### 📊 GitHub Profile Summary
 
-name: Profile graphics
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LokeshJayanth&theme=tokyonight" />
+</p>
 
-on:
-  schedule:
-    - cron: "0 0 * * *"   # daily, 5:30 AM IST
-  workflow_dispatch:       # lets you run it by hand
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LokeshJayanth&theme=tokyonight" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LokeshJayanth&theme=tokyonight" />
+</p>
 
-permissions:
-  contents: write
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: 3D contribution graph
-        uses: yoshi389111/github-profile-3d-contrib@latest
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-
-      - name: Contribution snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: dist/snake.svg?palette=github-dark
-
-      - name: Collect files
-        run: cp profile-3d-contrib/profile-night-rainbow.svg dist/
-
-      - name: Publish to the output branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LokeshJayanth&theme=tokyonight" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=LokeshJayanth&theme=tokyonight" />
+</p>
 
 ### 🌐 Connect with me
 
