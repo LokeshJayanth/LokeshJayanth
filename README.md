@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Cinematic Data Science Battlefield Portfolio.png" width="100%">
+<img src="Lokesh Jayanth S_ Data Science Portfolio.png" width="100%">
 
 <br>
 
