@@ -20,20 +20,9 @@ Passionate about building intelligent systems 🤖 and solving real-world proble
 ---
 
 <!-- 🔥 Tech Stack Icons -->
-<div align="center">
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" width="50"/>
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" width="50"/>
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" width="50"/>
-  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="50"/>
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" width="50"/>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="50"/>
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" width="50"/>
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,mysql,react,docker,github" alt="Python, Java, JavaScript, MySQL, React, Docker, GitHub">
+</p>
 
 ---
 <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
